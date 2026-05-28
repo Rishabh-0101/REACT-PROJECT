@@ -1,0 +1,96 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #ffffff;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Text Selection */
+
+::selection {
+  background: #febd69;
+  color: black;
+}
+
+/* Default Styling */
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+select {
+  font-family: Arial, sans-serif;
+}
+
+/* Button Animation */
+
+button {
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.95;
+  transform: scale(1.02);
+}
+
+/* Product Card Smooth Effect */
+
+.product-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Smooth Hero Image Animation */
+
+.hero-image {
+  transition: all 0.8s ease-in-out;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  button {
+    transform: none !important;
+  }
+}
